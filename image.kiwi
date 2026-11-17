@@ -34,7 +34,7 @@
           password="$1$xyz$bK93SeXkJSOeaFfdbGu9f." pwdformat="encrypted"/>
   </users>
   <preferences>
-    <version>2026.12.19</version>
+    <version>2027-lts-preview-rc0-2026.12.21</version>
     <packagemanager>dnf5</packagemanager>
     <keytable>us</keytable>
     <timezone>UTC</timezone>
@@ -132,6 +132,8 @@
     <package name="dracut-kiwi-oem-dump"/>
     <package name="systemd-repart"/>
     <package name="cloud-init"/>
+    <package name="fastfetch"/>
+    <package name="firewalld"/>
   </packages>
 
   <packages type="image" profiles="livecd" patternType="plusRecommended">
@@ -150,6 +152,7 @@
     <package name="sddm"/>
     <package name="calamares"/>
     <package name="gnupg"/>
+    <package name="fastfetch"/>
   </packages>
   <packages type="image" profiles="livecd_kde">
     <package name="gnupg"/>
@@ -164,6 +167,9 @@
     <package name="firefox"/>
     <package name="konsole"/>
     <package name="discover"/>
+    <package name="vulkan-tools"/>
+    <package name="libva-utils"/>
+    <package name="fastfetch"/>
   </packages>
 
   <packages type="bootstrap">

@@ -91,3 +91,4 @@ WantedBy=sysinit.target
 EOF
     baseService systemd-firstboot on
 esac
+sh -c "echo -e 'NAME=\"openRuyi\"\nPRETTY_NAME=\"openRuyi 2027 LTS Preview RC0\"\nID=\"openruyi\"\nID_LIKE=\"openruyi\"\nLOGO=\"openRuyi\"\nVERSION_ID=\"2027-LTS-Preview-RC0\"\nVERSION=\"2027 LTS Preview RC0\"' > /etc/os-release"

@@ -123,10 +123,10 @@ navigation: widget
 strings:
     productName:         "${NAME}"
     shortProductName:    openruyi
-    version:             Creek
-    shortVersion:        Creek
-    versionedName:       openRuyi GNU/Linux "Creek"
-    shortVersionedName:  openRuyi Creek
+    version:             "2027 LTS Preview RC0"
+    shortVersion:        "2027 LTS Preview RC0"
+    versionedName:       openRuyi GNU/Linux 2027 LTS Preview RC0
+    shortVersionedName:  openRuyi 2027 LTS Preview RC0
     bootloaderEntryName: openruyi
     productUrl:          https://www.openruyi.cn
     supportUrl:          https://github.com/openRuyi-project/openruyi/issues
