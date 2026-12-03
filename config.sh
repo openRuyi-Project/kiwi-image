@@ -50,6 +50,7 @@ EOF
     echo "livecd"
     if [ -f /etc/sddm.conf ]; then
         echo -e '[Autologin]\nUser=openruyi\nSession=labwc\n' >> /etc/sddm.conf
+        echo -e '[Wayland]\nCompositorCommand=weston --shell=kiosk --continue-without-input' >> /etc/sddm.conf
     fi
     echo "WLR_NO_HARDWARE_CURSORS=1" >> /etc/environment
     ;;
